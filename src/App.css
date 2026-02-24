@@ -1,0 +1,32 @@
+:root {
+  --ems-blue: #0D6EFD;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background-color: var(--ems-blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  z-index: 1000;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  background-color: var(--ems-blue);
+  color: white;
+  text-align: center;
+  line-height: 50px;
+}
+
+.content {
+  padding-top: 60px;
+  padding-bottom: 50px;
+}

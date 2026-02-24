@@ -1,0 +1,9 @@
+import api from "./ApiClient"
+
+export const getUserProfileById = (id) => {
+  return api.get(`/user/profile/${id}`)
+}
+
+export const updateUserProfile = (id, user) => {
+  return api.put(`/user/update/${id}`, user)
+}
